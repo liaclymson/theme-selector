@@ -1,0 +1,104 @@
+/* Design Package: Localhost Supervisor / Default
+   Source selector: :root
+   Source file: ../localhost-supervisor/public/index.html
+*/
+
+:root,
+.theme-default,
+[data-theme="default"] {
+  --accent-foreground: #e6edf3;
+  --action-commit: #3fb950;
+  --action-commit-hover: #3fb950;
+  --action-followup: #58a6ff;
+  --action-followup-hover: #58a6ff;
+  --action-verify: #3fb950;
+  --action-verify-hover: #3fb950;
+  --action-view: #58a6ff;
+  --background: #0d1117;
+  --bg: #0d1117;
+  --blue: #58a6ff;
+  --border: #30363d;
+  --brand-400: #58a6ff;
+  --brand-500: #58a6ff;
+  --brand-600: #58a6ff;
+  --card: #161b22;
+  --card-foreground: #e6edf3;
+  --chart-1: #58a6ff;
+  --chart-2: #3fb950;
+  --chart-5: #f85149;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --foreground: #e6edf3;
+  --foreground-muted: #8b949e;
+  --foreground-secondary: #8b949e;
+  --green: #3fb950;
+  --input: #1c2128;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --muted: #1c2128;
+  --muted-foreground: #8b949e;
+  --orange: #d29922;
+  --popover: #1c2128;
+  --popover-foreground: #e6edf3;
+  --primary: #58a6ff;
+  --primary-foreground: #111827;
+  --radius: 8px;
+  --red: #f85149;
+  --ring: #58a6ff;
+  --running-indicator: #58a6ff;
+  --running-indicator-text: #58a6ff;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --secondary: #1c2128;
+  --secondary-foreground: #e6edf3;
+  --sidebar-accent-foreground: #e6edf3;
+  --sidebar-border: #30363d;
+  --sidebar-foreground: #e6edf3;
+  --status-error: #f85149;
+  --status-info: #58a6ff;
+  --status-success: #3fb950;
+  --surface: #161b22;
+  --surface-2: #1c2128;
+  --text: #e6edf3;
+  --text-dim: #8b949e;
+}
+
+.dp-shell {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.dp-card {
+  background: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.dp-button-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border: 1px solid transparent;
+  border-radius: calc(var(--radius) - 2px);
+}
+
+.dp-button-danger {
+  background: var(--status-error);
+  color: #fff;
+}
+
+.dp-port-badge {
+  color: var(--primary);
+  background: color-mix(in oklch, var(--primary) 12%, transparent);
+  border: 1px solid color-mix(in oklch, var(--primary) 30%, transparent);
+  border-radius: calc(var(--radius) - 2px);
+  font-family: var(--font-mono);
+}
+
+.dp-muted-text {
+  color: var(--muted-foreground);
+}
+
+.dp-code, .dp-mono {
+  font-family: var(--font-mono);
+}

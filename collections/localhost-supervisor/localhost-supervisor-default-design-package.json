@@ -1,0 +1,1121 @@
+{
+  "schemaVersion": "design-package.v1",
+  "generatedAt": "2026-07-01T15:57:25.884Z",
+  "source": {
+    "applicationId": "localhost-supervisor",
+    "applicationName": "Localhost Supervisor",
+    "presetValue": "default",
+    "presetLabel": "Default",
+    "presetType": "Dark",
+    "sourceFile": "../localhost-supervisor/public/index.html",
+    "sourceSelector": ":root",
+    "rawVariableCount": 13,
+    "normalizedAliases": {
+      "--background": "--bg",
+      "--foreground": "--text",
+      "--foreground-secondary": "--text-dim",
+      "--foreground-muted": "--text-dim",
+      "--card": "--surface",
+      "--card-foreground": "--foreground",
+      "--popover": "--surface-2",
+      "--popover-foreground": "--foreground",
+      "--primary": "--blue",
+      "--brand-500": "--blue",
+      "--brand-400": "--blue",
+      "--brand-600": "--blue",
+      "--secondary": "--surface-2",
+      "--secondary-foreground": "--foreground",
+      "--muted": "--surface-2",
+      "--muted-foreground": "--text-dim",
+      "--accent-foreground": "--foreground",
+      "--input": "--surface-2",
+      "--ring": "--primary",
+      "--font-sans": "--sans",
+      "--font-mono": "--mono",
+      "--status-success": "--green",
+      "--status-error": "--red",
+      "--status-info": "--blue",
+      "--chart-1": "--primary",
+      "--chart-2": "--green",
+      "--chart-5": "--red",
+      "--sidebar-foreground": "--foreground",
+      "--sidebar-accent-foreground": "--foreground",
+      "--sidebar-border": "--border",
+      "--action-view": "--primary",
+      "--action-verify": "--green",
+      "--action-verify-hover": "--green",
+      "--action-followup": "--blue",
+      "--action-followup-hover": "--blue",
+      "--action-commit": "--green",
+      "--action-commit-hover": "--green",
+      "--running-indicator": "--primary",
+      "--running-indicator-text": "--primary",
+      "--primary-foreground": "inferred-contrast"
+    },
+    "componentProfile": {
+      "profileId": "supervisor-dashboard",
+      "density": "compact",
+      "roleCounts": {
+        "button": 6,
+        "surface": 7,
+        "preview": 6,
+        "badge": 7,
+        "layout": 5,
+        "field": 5
+      },
+      "primaryLayout": "grid",
+      "confidence": "medium",
+      "fidelityScore": 100,
+      "missingSignals": [],
+      "sourceSelectors": [
+        ".btn",
+        ".status-strip",
+        "#previewDialog",
+        ".port-badge",
+        ".preview-fallback",
+        ".header",
+        ".card",
+        ".cmd",
+        ".preview-dialog-head .port-pill",
+        ".card-head",
+        ".uptime-badge",
+        ".modal-command",
+        "dialog",
+        ".countdown",
+        ".desc-field",
+        ".card-head .kill-head"
+      ]
+    }
+  },
+  "tokens": {
+    "format": "css-custom-properties",
+    "variables": {
+      "--accent-foreground": "#e6edf3",
+      "--action-commit": "#3fb950",
+      "--action-commit-hover": "#3fb950",
+      "--action-followup": "#58a6ff",
+      "--action-followup-hover": "#58a6ff",
+      "--action-verify": "#3fb950",
+      "--action-verify-hover": "#3fb950",
+      "--action-view": "#58a6ff",
+      "--background": "#0d1117",
+      "--bg": "#0d1117",
+      "--blue": "#58a6ff",
+      "--border": "#30363d",
+      "--brand-400": "#58a6ff",
+      "--brand-500": "#58a6ff",
+      "--brand-600": "#58a6ff",
+      "--card": "#161b22",
+      "--card-foreground": "#e6edf3",
+      "--chart-1": "#58a6ff",
+      "--chart-2": "#3fb950",
+      "--chart-5": "#f85149",
+      "--font-mono": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+      "--font-sans": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+      "--foreground": "#e6edf3",
+      "--foreground-muted": "#8b949e",
+      "--foreground-secondary": "#8b949e",
+      "--green": "#3fb950",
+      "--input": "#1c2128",
+      "--mono": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+      "--muted": "#1c2128",
+      "--muted-foreground": "#8b949e",
+      "--orange": "#d29922",
+      "--popover": "#1c2128",
+      "--popover-foreground": "#e6edf3",
+      "--primary": "#58a6ff",
+      "--primary-foreground": "#111827",
+      "--radius": "8px",
+      "--red": "#f85149",
+      "--ring": "#58a6ff",
+      "--running-indicator": "#58a6ff",
+      "--running-indicator-text": "#58a6ff",
+      "--sans": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+      "--secondary": "#1c2128",
+      "--secondary-foreground": "#e6edf3",
+      "--sidebar-accent-foreground": "#e6edf3",
+      "--sidebar-border": "#30363d",
+      "--sidebar-foreground": "#e6edf3",
+      "--status-error": "#f85149",
+      "--status-info": "#58a6ff",
+      "--status-success": "#3fb950",
+      "--surface": "#161b22",
+      "--surface-2": "#1c2128",
+      "--text": "#e6edf3",
+      "--text-dim": "#8b949e"
+    }
+  },
+  "typography": {
+    "source": "theme-css",
+    "defaultUiFont": {
+      "variable": "--font-sans",
+      "value": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    },
+    "defaultCodeFont": {
+      "variable": "--font-mono",
+      "value": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    "importRequirements": [
+      "Load JetBrains Mono from Google Fonts or provide the fallback mono stack before this package CSS."
+    ]
+  },
+  "componentRecipes": {
+    "profile": "supervisor-dashboard",
+    "fidelity": "source-informed",
+    "fidelityScore": 100,
+    "missingSignals": [],
+    "recipes": [
+      {
+        "id": "button-default-btn",
+        "role": "button",
+        "variant": "default",
+        "label": "btn",
+        "selectors": [
+          ".btn"
+        ],
+        "cssProperties": {
+          "font-family": "var(--sans)",
+          "font-size": "13px",
+          "font-weight": "500",
+          "color": "var(--text)",
+          "background": "var(--surface-2)",
+          "border": "1px solid var(--border)",
+          "border-radius": "6px",
+          "padding": "6px 12px",
+          "cursor": "pointer",
+          "display": "inline-flex",
+          "align-items": "center",
+          "gap": "6px",
+          "min-height": "34px"
+        },
+        "importance": 20,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-status-strip",
+        "role": "surface",
+        "variant": "default",
+        "label": "status-strip",
+        "selectors": [
+          ".status-strip"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "align-items": "center",
+          "justify-content": "space-between",
+          "gap": "12px",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "background": "var(--surface)",
+          "padding": "10px 14px",
+          "color": "var(--text-dim)",
+          "font-size": "13px"
+        },
+        "importance": 15,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-previewdialog",
+        "role": "preview",
+        "variant": "default",
+        "label": "previewDialog",
+        "selectors": [
+          "#previewDialog"
+        ],
+        "cssProperties": {
+          "width": "min(1100px, calc(100vw - 32px))",
+          "height": "min(760px, calc(100vh - 32px))",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "padding": "0",
+          "background": "var(--surface)",
+          "color": "var(--text)",
+          "box-shadow": "0 24px 60px rgba(0,0,0,0.8)",
+          "display": "flex",
+          "flex-direction": "column",
+          "margin": "0"
+        },
+        "importance": 15,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "badge-default-port-badge",
+        "role": "badge",
+        "variant": "default",
+        "label": "port-badge",
+        "selectors": [
+          ".port-badge"
+        ],
+        "cssProperties": {
+          "font-family": "var(--mono)",
+          "font-size": "22px",
+          "font-weight": "700",
+          "color": "var(--blue)",
+          "background": "rgba(88, 166, 255, 0.1)",
+          "border": "1px solid rgba(88, 166, 255, 0.25)",
+          "border-radius": "6px",
+          "padding": "4px 10px",
+          "line-height": "1.2"
+        },
+        "importance": 13,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-preview-fallback",
+        "role": "preview",
+        "variant": "default",
+        "label": "preview-fallback",
+        "selectors": [
+          ".preview-fallback"
+        ],
+        "cssProperties": {
+          "display": "none",
+          "align-items": "center",
+          "justify-content": "center",
+          "flex-direction": "column",
+          "gap": "6px",
+          "color": "var(--text-dim)",
+          "font-family": "var(--mono)",
+          "font-size": "11px",
+          "background": "var(--surface-2)"
+        },
+        "importance": 13,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "layout-default-header",
+        "role": "layout",
+        "variant": "default",
+        "label": "header",
+        "selectors": [
+          ".header"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "align-items": "center",
+          "justify-content": "space-between",
+          "gap": "16px",
+          "padding": "14px 18px",
+          "background": "var(--surface)",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)"
+        },
+        "importance": 12,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-card",
+        "role": "surface",
+        "variant": "default",
+        "label": "card",
+        "selectors": [
+          ".card"
+        ],
+        "cssProperties": {
+          "background": "var(--surface)",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "display": "grid",
+          "grid-template-columns": "180px 1fr 380px",
+          "overflow": "hidden",
+          "min-height": "140px"
+        },
+        "importance": 12,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "field-default-cmd",
+        "role": "field",
+        "variant": "default",
+        "label": "cmd",
+        "selectors": [
+          ".cmd"
+        ],
+        "cssProperties": {
+          "font-family": "var(--mono)",
+          "font-size": "12px",
+          "color": "var(--text)",
+          "background": "var(--bg)",
+          "border": "1px solid var(--border)",
+          "border-radius": "6px",
+          "padding": "6px 10px",
+          "cursor": "pointer"
+        },
+        "importance": 12,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "badge-default-preview-dialog-head",
+        "role": "badge",
+        "variant": "default",
+        "label": "preview-dialog-head port-pill",
+        "selectors": [
+          ".preview-dialog-head .port-pill"
+        ],
+        "cssProperties": {
+          "font-family": "var(--mono)",
+          "font-size": "13px",
+          "font-weight": "700",
+          "color": "var(--blue)",
+          "background": "rgba(88,166,255,0.1)",
+          "border": "1px solid rgba(88,166,255,0.25)",
+          "border-radius": "6px",
+          "padding": "3px 8px"
+        },
+        "importance": 12,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-card-head",
+        "role": "surface",
+        "variant": "default",
+        "label": "card-head",
+        "selectors": [
+          ".card-head"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "flex-direction": "column",
+          "align-items": "flex-start",
+          "gap": "8px",
+          "padding": "14px 12px",
+          "background": "var(--surface-2)",
+          "justify-content": "flex-start"
+        },
+        "importance": 10,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "badge-default-uptime-badge",
+        "role": "badge",
+        "variant": "default",
+        "label": "uptime-badge",
+        "selectors": [
+          ".uptime-badge"
+        ],
+        "cssProperties": {
+          "font-family": "var(--mono)",
+          "font-size": "11px",
+          "font-weight": "500",
+          "padding": "3px 8px",
+          "border-radius": "999px",
+          "border": "1px solid"
+        },
+        "importance": 10,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-modal-command",
+        "role": "surface",
+        "variant": "default",
+        "label": "modal-command",
+        "selectors": [
+          ".modal-command"
+        ],
+        "cssProperties": {
+          "font-family": "var(--mono)",
+          "font-size": "12px",
+          "background": "var(--bg)",
+          "border": "1px solid var(--border)",
+          "border-radius": "6px",
+          "padding": "10px 12px",
+          "color": "var(--text)",
+          "overflow": "auto"
+        },
+        "importance": 10,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-surface",
+        "role": "surface",
+        "variant": "default",
+        "label": "surface",
+        "selectors": [
+          "dialog"
+        ],
+        "cssProperties": {
+          "width": "min(520px, calc(100% - 28px))",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "padding": "0",
+          "background": "var(--surface)",
+          "color": "var(--text)",
+          "box-shadow": "0 24px 60px rgba(0,0,0,0.7)"
+        },
+        "importance": 9,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "badge-default-countdown",
+        "role": "badge",
+        "variant": "default",
+        "label": "countdown",
+        "selectors": [
+          ".countdown"
+        ],
+        "cssProperties": {
+          "height": "6px",
+          "border-radius": "999px",
+          "background": "var(--surface-2)",
+          "overflow": "hidden",
+          "border": "1px solid var(--border)"
+        },
+        "importance": 9,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "field-default-desc-field",
+        "role": "field",
+        "variant": "default",
+        "label": "desc-field",
+        "selectors": [
+          ".desc-field"
+        ],
+        "cssProperties": {
+          "font-size": "12px",
+          "color": "var(--text-dim)",
+          "line-height": "1.4",
+          "padding": "6px 10px",
+          "background": "rgba(88,166,255,0.05)",
+          "border-radius": "0 4px 4px 0"
+        },
+        "importance": 9,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "button-danger-card-head",
+        "role": "button",
+        "variant": "danger",
+        "label": "card-head kill-head",
+        "selectors": [
+          ".card-head .kill-head"
+        ],
+        "cssProperties": {
+          "width": "100%",
+          "justify-content": "center",
+          "font-size": "11px",
+          "min-height": "28px"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-card-body",
+        "role": "surface",
+        "variant": "default",
+        "label": "card-body",
+        "selectors": [
+          ".card-body"
+        ],
+        "cssProperties": {
+          "padding": "12px 14px",
+          "display": "flex",
+          "flex-direction": "column",
+          "gap": "8px",
+          "min-width": "0"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "field-default-field-label",
+        "role": "field",
+        "variant": "default",
+        "label": "field-label",
+        "selectors": [
+          ".field-label"
+        ],
+        "cssProperties": {
+          "font-size": "10px",
+          "text-transform": "uppercase",
+          "letter-spacing": "0.5px",
+          "color": "var(--text-dim)",
+          "font-weight": "600"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "field-default-field-val",
+        "role": "field",
+        "variant": "default",
+        "label": "field-val",
+        "selectors": [
+          ".field-val"
+        ],
+        "cssProperties": {
+          "font-family": "var(--mono)",
+          "font-size": "12px",
+          "color": "var(--text)",
+          "overflow": "hidden"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "field-default-cmd",
+        "role": "field",
+        "variant": "default",
+        "label": "cmd toggle",
+        "selectors": [
+          ".cmd .toggle"
+        ],
+        "cssProperties": {
+          "font-family": "var(--sans)",
+          "font-size": "10px",
+          "color": "var(--blue)",
+          "display": "inline-block"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-preview",
+        "role": "preview",
+        "variant": "default",
+        "label": "preview",
+        "selectors": [
+          ".preview"
+        ],
+        "cssProperties": {
+          "width": "380px",
+          "height": "214px",
+          "background": "var(--bg)",
+          "overflow": "hidden"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-preview",
+        "role": "preview",
+        "variant": "default",
+        "label": "preview",
+        "selectors": [
+          ".preview iframe"
+        ],
+        "cssProperties": {
+          "width": "1280px",
+          "height": "720px",
+          "border": "0",
+          "display": "block"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-danger-empty",
+        "role": "surface",
+        "variant": "danger",
+        "label": "empty error-state",
+        "selectors": [
+          ".empty, .error-state"
+        ],
+        "cssProperties": {
+          "display": "none",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "background": "var(--surface)",
+          "padding": "32px",
+          "color": "var(--text-dim)"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "layout-default-modal-banner",
+        "role": "layout",
+        "variant": "default",
+        "label": "modal-banner",
+        "selectors": [
+          ".modal-banner"
+        ],
+        "cssProperties": {
+          "padding": "14px 18px",
+          "font-size": "14px",
+          "font-weight": "600",
+          "display": "flex",
+          "align-items": "center",
+          "gap": "10px"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "button-default-card-foot",
+        "role": "button",
+        "variant": "default",
+        "label": "card-foot btn",
+        "selectors": [
+          ".card-foot .btn"
+        ],
+        "cssProperties": {
+          "width": "100%",
+          "justify-content": "center",
+          "font-size": "12px",
+          "min-height": "28px"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-preview-dialog-head",
+        "role": "preview",
+        "variant": "default",
+        "label": "preview-dialog-head",
+        "selectors": [
+          ".preview-dialog-head"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "align-items": "center",
+          "gap": "12px",
+          "padding": "10px 14px"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-preview-dialog-head",
+        "role": "preview",
+        "variant": "default",
+        "label": "preview-dialog-head proc-label",
+        "selectors": [
+          ".preview-dialog-head .proc-label"
+        ],
+        "cssProperties": {
+          "font-family": "var(--mono)",
+          "font-size": "12px",
+          "color": "var(--text-dim)",
+          "overflow": "hidden"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "button-primary-btn-primary",
+        "role": "button",
+        "variant": "primary",
+        "label": "btn-primary",
+        "selectors": [
+          ".btn-primary"
+        ],
+        "cssProperties": {
+          "color": "#fff",
+          "background": "var(--blue)",
+          "border-color": "transparent"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "button-danger-btn-danger",
+        "role": "button",
+        "variant": "danger",
+        "label": "btn-danger",
+        "selectors": [
+          ".btn-danger"
+        ],
+        "cssProperties": {
+          "color": "#fff",
+          "background": "var(--red)",
+          "border-color": "transparent"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "button-warning-btn-warn",
+        "role": "button",
+        "variant": "warning",
+        "label": "btn-warn",
+        "selectors": [
+          ".btn-warn"
+        ],
+        "cssProperties": {
+          "color": "#fff",
+          "background": "var(--orange)",
+          "border-color": "transparent"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "layout-default-header-right",
+        "role": "layout",
+        "variant": "default",
+        "label": "header-right",
+        "selectors": [
+          ".header-right"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "align-items": "center",
+          "gap": "12px"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "layout-default-grid",
+        "role": "layout",
+        "variant": "default",
+        "label": "grid",
+        "selectors": [
+          ".grid"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "flex-direction": "column",
+          "gap": "8px"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "badge-success-uptime-green",
+        "role": "badge",
+        "variant": "success",
+        "label": "uptime-green",
+        "selectors": [
+          ".uptime-green"
+        ],
+        "cssProperties": {
+          "color": "var(--green)",
+          "background": "rgba(63,185,80,0.1)",
+          "border-color": "rgba(63,185,80,0.3)"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "badge-warning-uptime-orange",
+        "role": "badge",
+        "variant": "warning",
+        "label": "uptime-orange",
+        "selectors": [
+          ".uptime-orange"
+        ],
+        "cssProperties": {
+          "color": "var(--orange)",
+          "background": "rgba(210,153,34,0.1)",
+          "border-color": "rgba(210,153,34,0.3)"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "badge-danger-uptime-red",
+        "role": "badge",
+        "variant": "danger",
+        "label": "uptime-red",
+        "selectors": [
+          ".uptime-red"
+        ],
+        "cssProperties": {
+          "color": "var(--red)",
+          "background": "rgba(248,81,73,0.1)",
+          "border-color": "rgba(248,81,73,0.3)"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "layout-default-meta-row",
+        "role": "layout",
+        "variant": "default",
+        "label": "meta-row",
+        "selectors": [
+          ".meta-row"
+        ],
+        "cssProperties": {
+          "display": "grid",
+          "grid-template-columns": "1fr 1fr",
+          "gap": "8px"
+        },
+        "importance": 7,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      }
+    ],
+    "layoutRecipes": [
+      {
+        "id": "surface-default-status-strip",
+        "role": "surface",
+        "variant": "default",
+        "label": "status-strip",
+        "selectors": [
+          ".status-strip"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "align-items": "center",
+          "justify-content": "space-between",
+          "gap": "12px",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "background": "var(--surface)",
+          "padding": "10px 14px",
+          "color": "var(--text-dim)",
+          "font-size": "13px"
+        },
+        "importance": 15,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-previewdialog",
+        "role": "preview",
+        "variant": "default",
+        "label": "previewDialog",
+        "selectors": [
+          "#previewDialog"
+        ],
+        "cssProperties": {
+          "width": "min(1100px, calc(100vw - 32px))",
+          "height": "min(760px, calc(100vh - 32px))",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "padding": "0",
+          "background": "var(--surface)",
+          "color": "var(--text)",
+          "box-shadow": "0 24px 60px rgba(0,0,0,0.8)",
+          "display": "flex",
+          "flex-direction": "column",
+          "margin": "0"
+        },
+        "importance": 15,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-preview-fallback",
+        "role": "preview",
+        "variant": "default",
+        "label": "preview-fallback",
+        "selectors": [
+          ".preview-fallback"
+        ],
+        "cssProperties": {
+          "display": "none",
+          "align-items": "center",
+          "justify-content": "center",
+          "flex-direction": "column",
+          "gap": "6px",
+          "color": "var(--text-dim)",
+          "font-family": "var(--mono)",
+          "font-size": "11px",
+          "background": "var(--surface-2)"
+        },
+        "importance": 13,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "layout-default-header",
+        "role": "layout",
+        "variant": "default",
+        "label": "header",
+        "selectors": [
+          ".header"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "align-items": "center",
+          "justify-content": "space-between",
+          "gap": "16px",
+          "padding": "14px 18px",
+          "background": "var(--surface)",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)"
+        },
+        "importance": 12,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-card",
+        "role": "surface",
+        "variant": "default",
+        "label": "card",
+        "selectors": [
+          ".card"
+        ],
+        "cssProperties": {
+          "background": "var(--surface)",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "display": "grid",
+          "grid-template-columns": "180px 1fr 380px",
+          "overflow": "hidden",
+          "min-height": "140px"
+        },
+        "importance": 12,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-card-head",
+        "role": "surface",
+        "variant": "default",
+        "label": "card-head",
+        "selectors": [
+          ".card-head"
+        ],
+        "cssProperties": {
+          "display": "flex",
+          "flex-direction": "column",
+          "align-items": "flex-start",
+          "gap": "8px",
+          "padding": "14px 12px",
+          "background": "var(--surface-2)",
+          "justify-content": "flex-start"
+        },
+        "importance": 10,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-modal-command",
+        "role": "surface",
+        "variant": "default",
+        "label": "modal-command",
+        "selectors": [
+          ".modal-command"
+        ],
+        "cssProperties": {
+          "font-family": "var(--mono)",
+          "font-size": "12px",
+          "background": "var(--bg)",
+          "border": "1px solid var(--border)",
+          "border-radius": "6px",
+          "padding": "10px 12px",
+          "color": "var(--text)",
+          "overflow": "auto"
+        },
+        "importance": 10,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-surface",
+        "role": "surface",
+        "variant": "default",
+        "label": "surface",
+        "selectors": [
+          "dialog"
+        ],
+        "cssProperties": {
+          "width": "min(520px, calc(100% - 28px))",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "padding": "0",
+          "background": "var(--surface)",
+          "color": "var(--text)",
+          "box-shadow": "0 24px 60px rgba(0,0,0,0.7)"
+        },
+        "importance": 9,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-default-card-body",
+        "role": "surface",
+        "variant": "default",
+        "label": "card-body",
+        "selectors": [
+          ".card-body"
+        ],
+        "cssProperties": {
+          "padding": "12px 14px",
+          "display": "flex",
+          "flex-direction": "column",
+          "gap": "8px",
+          "min-width": "0"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-preview",
+        "role": "preview",
+        "variant": "default",
+        "label": "preview",
+        "selectors": [
+          ".preview"
+        ],
+        "cssProperties": {
+          "width": "380px",
+          "height": "214px",
+          "background": "var(--bg)",
+          "overflow": "hidden"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "preview-default-preview",
+        "role": "preview",
+        "variant": "default",
+        "label": "preview",
+        "selectors": [
+          ".preview iframe"
+        ],
+        "cssProperties": {
+          "width": "1280px",
+          "height": "720px",
+          "border": "0",
+          "display": "block"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      },
+      {
+        "id": "surface-danger-empty",
+        "role": "surface",
+        "variant": "danger",
+        "label": "empty error-state",
+        "selectors": [
+          ".empty, .error-state"
+        ],
+        "cssProperties": {
+          "display": "none",
+          "border": "1px solid var(--border)",
+          "border-radius": "var(--radius)",
+          "background": "var(--surface)",
+          "padding": "32px",
+          "color": "var(--text-dim)"
+        },
+        "importance": 8,
+        "sourceFile": "../localhost-supervisor/public/index.html"
+      }
+    ],
+    "roleCounts": {
+      "button": 6,
+      "surface": 7,
+      "preview": 6,
+      "badge": 7,
+      "layout": 5,
+      "field": 5
+    },
+    "evidence": [
+      ".btn",
+      ".status-strip",
+      "#previewDialog",
+      ".port-badge",
+      ".preview-fallback",
+      ".header",
+      ".card",
+      ".cmd",
+      ".preview-dialog-head .port-pill",
+      ".card-head",
+      ".uptime-badge",
+      ".modal-command",
+      "dialog",
+      ".countdown",
+      ".desc-field",
+      ".card-head .kill-head"
+    ]
+  },
+  "exports": {
+    "cssFileName": "localhost-supervisor-default-design-package.css",
+    "jsonFileName": "localhost-supervisor-default-design-package.json",
+    "css": "/* Design Package: Localhost Supervisor / Default\n   Source selector: :root\n   Source file: ../localhost-supervisor/public/index.html\n*/\n\n:root,\n.theme-default,\n[data-theme=\"default\"] {\n  --accent-foreground: #e6edf3;\n  --action-commit: #3fb950;\n  --action-commit-hover: #3fb950;\n  --action-followup: #58a6ff;\n  --action-followup-hover: #58a6ff;\n  --action-verify: #3fb950;\n  --action-verify-hover: #3fb950;\n  --action-view: #58a6ff;\n  --background: #0d1117;\n  --bg: #0d1117;\n  --blue: #58a6ff;\n  --border: #30363d;\n  --brand-400: #58a6ff;\n  --brand-500: #58a6ff;\n  --brand-600: #58a6ff;\n  --card: #161b22;\n  --card-foreground: #e6edf3;\n  --chart-1: #58a6ff;\n  --chart-2: #3fb950;\n  --chart-5: #f85149;\n  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;\n  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;\n  --foreground: #e6edf3;\n  --foreground-muted: #8b949e;\n  --foreground-secondary: #8b949e;\n  --green: #3fb950;\n  --input: #1c2128;\n  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;\n  --muted: #1c2128;\n  --muted-foreground: #8b949e;\n  --orange: #d29922;\n  --popover: #1c2128;\n  --popover-foreground: #e6edf3;\n  --primary: #58a6ff;\n  --primary-foreground: #111827;\n  --radius: 8px;\n  --red: #f85149;\n  --ring: #58a6ff;\n  --running-indicator: #58a6ff;\n  --running-indicator-text: #58a6ff;\n  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;\n  --secondary: #1c2128;\n  --secondary-foreground: #e6edf3;\n  --sidebar-accent-foreground: #e6edf3;\n  --sidebar-border: #30363d;\n  --sidebar-foreground: #e6edf3;\n  --status-error: #f85149;\n  --status-info: #58a6ff;\n  --status-success: #3fb950;\n  --surface: #161b22;\n  --surface-2: #1c2128;\n  --text: #e6edf3;\n  --text-dim: #8b949e;\n}\n\n.dp-shell {\n  min-height: 100vh;\n  background: var(--background);\n  color: var(--foreground);\n  font-family: var(--font-sans);\n}\n\n.dp-card {\n  background: var(--card);\n  color: var(--card-foreground);\n  border: 1px solid var(--border);\n  border-radius: var(--radius);\n}\n\n.dp-button-primary {\n  background: var(--primary);\n  color: var(--primary-foreground);\n  border: 1px solid transparent;\n  border-radius: calc(var(--radius) - 2px);\n}\n\n.dp-button-danger {\n  background: var(--status-error);\n  color: #fff;\n}\n\n.dp-port-badge {\n  color: var(--primary);\n  background: color-mix(in oklch, var(--primary) 12%, transparent);\n  border: 1px solid color-mix(in oklch, var(--primary) 30%, transparent);\n  border-radius: calc(var(--radius) - 2px);\n  font-family: var(--font-mono);\n}\n\n.dp-muted-text {\n  color: var(--muted-foreground);\n}\n\n.dp-code, .dp-mono {\n  font-family: var(--font-mono);\n}\n"
+  },
+  "fidelityNotes": [
+    "Variables and component recipes were extracted from localhost-supervisor/public/index.html inline CSS.",
+    "Short source tokens such as --bg, --surface-2, --text-dim, --blue, --sans and --mono were normalized into product UI tokens.",
+    "Exact reproduction still requires equivalent component structure and loading JetBrains Mono."
+  ]
+}

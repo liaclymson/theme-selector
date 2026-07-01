@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Theme Selector Library</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <main class="workspace">
+        <section class="stage" aria-label="Theme preview workspace">
+          <header class="panel compact-header">
+            <div class="brand-title">
+              <p class="caption">CSS Theme Library</p>
+              <h1>Theme Selector Bible</h1>
+            </div>
+
+            <div class="theme-title">
+              <button
+                id="previewFavoriteToggle"
+                class="theme-favorite-action"
+                type="button"
+                aria-pressed="false"
+                aria-label="Add selected theme to favorites"
+                title="Add favorite"
+              >
+                ☆
+              </button>
+              <div>
+                <p id="selectedType" class="caption">Preset</p>
+                <h2 id="selectedLabel">Loading</h2>
+              </div>
+            </div>
+
+            <div class="control-bar" aria-label="Preview controls">
+              <div class="module-tabs" aria-label="Open supporting modules">
+                <button type="button" data-panel-target="library">Library</button>
+                <button type="button" data-panel-target="scan">Scan</button>
+              </div>
+            </div>
+          </header>
+
+          <section class="panel preview-panel preview-primary">
+            <div id="previewSurface" class="preview-surface">
+              <div class="app-frame">
+                <section class="demo-main">
+                  <div class="demo-toolbar">
+                    <div class="settings-title">
+                      <span class="settings-icon"></span>
+                      <div>
+                        <h3>Theme preview</h3>
+                        <p class="demo-caption">Selected package applied to a neutral product surface</p>
+                      </div>
+                    </div>
+                    <div class="preview-actions" aria-label="Selected theme actions">
+                      <button
+                        id="previewOpenVariables"
+                        class="ghost-action"
+                        type="button"
+                        aria-controls="utilityDrawer"
+                      >
+                        Variables
+                      </button>
+                      <button
+                        id="previewExportPackage"
+                        class="ghost-action"
+                        type="button"
+                        aria-controls="utilityDrawer"
+                      >
+                        Export
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="appearance-wrap">
+                    <article class="appearance-card">
+                      <div class="appearance-header">
+                        <span class="appearance-icon"></span>
+                        <div>
+                          <h4>Component set</h4>
+                          <p>Representative controls, surfaces and states from the selected design package.</p>
+                        </div>
+                      </div>
+
+                      <div id="recipePreview" class="recipe-preview" hidden></div>
+
+                      <div class="preview-package-grid" aria-label="Design package token preview">
+                        <section class="sample-panel navigation-panel">
+                          <div>
+                            <h5>Navigation</h5>
+                            <p>Default, hover, active and muted navigation items.</p>
+                          </div>
+                          <nav class="sample-nav" aria-label="Navigation state preview">
+                            <button type="button">Overview</button>
+                            <button class="is-hover" type="button">Workflows</button>
+                            <button type="button">Components</button>
+                            <button class="is-active" type="button">Theme</button>
+                            <button type="button">Activity</button>
+                            <button class="is-muted" type="button">Reports</button>
+                          </nav>
+                        </section>
+
+                        <section class="sample-panel actions-panel">
+                          <div>
+                            <h5>Actions</h5>
+                            <p>Semantic action tokens and loading feedback.</p>
+                          </div>
+                          <div class="sample-actions">
+                            <button class="secondary-action" type="button">View</button>
+                            <button class="success-action" type="button">Verify</button>
+                            <button class="followup-action" type="button">Follow up</button>
+                            <button class="commit-action" type="button">Commit</button>
+                            <button class="running-action" type="button">
+                              <span class="loading-dot"></span>
+                              Running
+                            </button>
+                          </div>
+                        </section>
+
+                        <section class="sample-panel">
+                          <div>
+                            <h5>Status</h5>
+                            <p>Success, warning, info, error and backlog states.</p>
+                          </div>
+                          <div class="status-row">
+                            <span class="badge success">success</span>
+                            <span class="badge warning">waiting</span>
+                            <span class="badge info">info</span>
+                            <span class="badge error">error</span>
+                            <span class="badge backlog">backlog</span>
+                          </div>
+                        </section>
+
+                        <section class="sample-panel chart-panel">
+                          <div>
+                            <h5>Chart palette</h5>
+                            <p>Secondary colors beyond the main accent.</p>
+                          </div>
+                          <div class="chart-row compact" aria-label="Chart color preview">
+                            <span style="--bar: var(--chart-1)"></span>
+                            <span style="--bar: var(--chart-2)"></span>
+                            <span style="--bar: var(--chart-3)"></span>
+                            <span style="--bar: var(--chart-4)"></span>
+                            <span style="--bar: var(--chart-5)"></span>
+                          </div>
+                        </section>
+
+                        <section class="sample-panel surface-panel">
+                          <div>
+                            <h5>Surfaces</h5>
+                            <p>Card, popover, muted and input layers.</p>
+                          </div>
+                          <div class="surface-stack" aria-label="Surface token preview">
+                            <span class="surface-card">card</span>
+                            <span class="surface-popover">popover</span>
+                            <span class="surface-muted">muted</span>
+                            <span class="surface-input">input</span>
+                          </div>
+                        </section>
+                      </div>
+
+                      <div class="settings-bottom-grid">
+                        <div class="settings-section">
+                          <div>
+                            <h5>Fields and type</h5>
+                            <p>Font stacks, input surface and focus border.</p>
+                          </div>
+                          <div class="font-grid">
+                            <label class="demo-input">
+                              <span>Text field</span>
+                              <input value="Interface sample" />
+                            </label>
+                            <label class="demo-input">
+                              <span>Code field</span>
+                              <input class="mono-input" value="token.preview" />
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="settings-section compact">
+                          <div>
+                            <h5>Interaction states</h5>
+                            <p>Default, hover, down, focus and disabled.</p>
+                          </div>
+                          <div class="state-grid" aria-label="Button interaction state preview">
+                            <button class="state-button" type="button">Default</button>
+                            <button class="state-button is-hover" type="button">Hover</button>
+                            <button class="state-button is-pressed" type="button">Down</button>
+                            <button class="state-button is-focus" type="button">Focus</button>
+                            <button class="state-button" type="button" disabled>Disabled</button>
+                          </div>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+                  <table class="preview-token-table" aria-label="Rendered theme tokens">
+                    <tbody id="previewTokenRows"></tbody>
+                  </table>
+                </section>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <aside id="utilityDrawer" class="utility-drawer" aria-label="Supporting modules" aria-hidden="true">
+          <div class="drawer-panel">
+            <header class="drawer-header">
+              <div class="drawer-title-block">
+                <h2 id="drawerTitle">Library</h2>
+                <p id="presetSummary" class="module-summary">Loading presets</p>
+              </div>
+              <button id="closeUtilityPanel" type="button">Close</button>
+            </header>
+
+            <section class="drawer-module" data-module-panel="library">
+              <div class="filters">
+                <label class="search-field">
+                  <span>Application</span>
+                  <select id="applicationFilter" aria-label="Filter application"></select>
+                </label>
+                <label class="search-field">
+                  <span>Search</span>
+                  <input id="presetSearch" type="search" placeholder="Dark, nord, rose..." />
+                </label>
+                <div class="segmented" aria-label="Theme type">
+                  <button class="is-active" type="button" data-type-filter="All">All</button>
+                  <button type="button" data-type-filter="Favorites" aria-label="Favorites" title="Favorites">
+                    <span aria-hidden="true">★</span>
+                  </button>
+                  <button type="button" data-type-filter="Dark" aria-label="Dark themes" title="Dark themes">
+                    <span aria-hidden="true">◐</span>
+                  </button>
+                  <button type="button" data-type-filter="Light" aria-label="Light themes" title="Light themes">
+                    <span aria-hidden="true">☀</span>
+                  </button>
+                </div>
+              </div>
+
+              <div id="presetList" class="preset-list"></div>
+            </section>
+
+            <section class="drawer-module variable-panel" data-module-panel="variables">
+              <p id="variableSummary" class="module-summary">All variables</p>
+
+              <div class="variable-tools">
+                <label class="search-field">
+                  <span>Find variable</span>
+                  <input id="variableSearch" type="search" placeholder="--brand, status, chart..." />
+                </label>
+                <select id="categoryFilter" aria-label="Filter category"></select>
+              </div>
+
+              <div class="table-wrap">
+                <table class="variable-table">
+                  <thead>
+                    <tr>
+                      <th>Variable</th>
+                      <th>Category</th>
+                      <th>Value</th>
+                    </tr>
+                  </thead>
+                  <tbody id="variableRows"></tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="drawer-module" data-module-panel="scan">
+              <section class="scanner-panel" aria-label="Scan app or site themes">
+                <p>Paste CSS, upload files, select a CSS folder, or fetch a public CSS/site URL.</p>
+                <div class="scanner-grid">
+                  <label class="search-field">
+                    <span>App name</span>
+                    <input id="scannerAppName" type="text" placeholder="My app" />
+                  </label>
+                  <label class="search-field">
+                    <span>App id</span>
+                    <input id="scannerAppId" type="text" placeholder="my-app" />
+                  </label>
+                  <label class="search-field wide">
+                    <span>URL</span>
+                    <input id="scannerUrl" type="url" placeholder="https://example.com/styles.css" />
+                  </label>
+                  <label class="search-field wide">
+                    <span>CSS files</span>
+                    <input id="scannerFiles" type="file" accept=".css,.html,.htm,text/css,text/html" multiple />
+                  </label>
+                  <label class="search-field wide">
+                    <span>CSS folder</span>
+                    <input
+                      id="scannerDirectory"
+                      type="file"
+                      accept=".css,.html,.htm,text/css,text/html"
+                      webkitdirectory
+                      multiple
+                    />
+                  </label>
+                  <label class="search-field wide">
+                    <span>CSS paste</span>
+                    <textarea
+                      id="scannerCss"
+                      class="scanner-textarea"
+                      placeholder=":root, .dark, [data-theme='dark'] { --background: ...; }"
+                    ></textarea>
+                  </label>
+                </div>
+                <div class="scanner-actions">
+                  <button id="scanThemeSource" type="button">Scan CSS</button>
+                  <button id="clearLocalScans" type="button">Clear scans</button>
+                </div>
+                <p id="scannerStatus" class="scanner-status">
+                  Browser scans normalize common design tokens and are saved locally. Use the CLI importer for permanent collections.
+                </p>
+              </section>
+            </section>
+
+            <section class="drawer-module package-panel" data-module-panel="package">
+              <div class="package-intro">
+                <p class="caption">Selected theme package</p>
+                <p>Export the selected theme with tokens, typography defaults and component recipes.</p>
+              </div>
+
+              <div class="package-actions">
+                <button id="drawerExportDesignPackage" class="primary-package-action" type="button">
+                  Download Package
+                </button>
+                <button id="drawerExportDesignCss" type="button">Download CSS</button>
+                <button id="copyPresetVars" type="button">Copy variables</button>
+                <details class="reference-links">
+                  <summary>Reference files</summary>
+                  <a class="link-button" href="./docs/theme-library-reference.md">Markdown</a>
+                  <a class="link-button" href="./docs/theme-library-reference.csv">CSV</a>
+                </details>
+              </div>
+
+              <div id="designPackageSummary" class="package-summary"></div>
+            </section>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="./data/theme-reference.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
